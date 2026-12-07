@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..800&family=Noto+Sans+Georgian:wght@400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/site.css?v=c11cf584">
 <link rel="stylesheet" href="../../assets/case.css?v=2be98de1">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"The model translated the code it remembered, not the page in front of it","description":"A translated citation stated a rule the Georgian paragraph does not contain. Models recognise a familiar building code and write its wording. Found, measured and bounded.","inLanguage":"en","url":"https://nosshar.github.io/cases/translation-fidelity/","mainEntityOfPage":"https://nosshar.github.io/cases/translation-fidelity/","image":"https://nosshar.github.io/assets/og/translation-fidelity.3ad79cd4.png","author":{"@type":"Person","@id":"https://nosshar.github.io/#me","name":"Maksim Afonin","jobTitle":"Senior Backend Engineer","url":"https://nosshar.github.io/","image":"https://nosshar.github.io/assets/photo-og.jpg","address":{"@type":"PostalAddress","addressLocality":"Tbilisi","addressCountry":"GE"},"sameAs":["https://www.linkedin.com/in/maksimafonin/","https://t.me/kornell","https://github.com/nosshar"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Maksim Afonin","item":"https://nosshar.github.io/"},{"@type":"ListItem","position":2,"name":"Selected work","item":"https://nosshar.github.io/#work"},{"@type":"ListItem","position":3,"name":"Translation fidelity","item":"https://nosshar.github.io/cases/translation-fidelity/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"The model translated the code it remembered, not the page in front of it","description":"A translated citation stated a rule the Georgian paragraph does not contain. Models recognise a familiar building code and write its wording. Found, measured and bounded.","inLanguage":"en","url":"https://nosshar.github.io/cases/translation-fidelity/","mainEntityOfPage":"https://nosshar.github.io/cases/translation-fidelity/","image":"https://nosshar.github.io/assets/og/translation-fidelity.3ad79cd4.png","author":{"@type":"Person","@id":"https://nosshar.github.io/#me","name":"Maksim Afonin","jobTitle":"Senior Backend Engineer","url":"https://nosshar.github.io/","image":"https://nosshar.github.io/assets/photo-og.jpg","address":{"@type":"PostalAddress","addressLocality":"Tbilisi","addressCountry":"GE"},"sameAs":["https://www.linkedin.com/in/maksimafonin/","https://t.me/kornell"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Maksim Afonin","item":"https://nosshar.github.io/"},{"@type":"ListItem","position":2,"name":"Selected work","item":"https://nosshar.github.io/#work"},{"@type":"ListItem","position":3,"name":"Translation fidelity","item":"https://nosshar.github.io/cases/translation-fidelity/"}]}]}</script>
 <script src="../../app.js?v=664bd25c" defer></script>
 </head>
 <body class="case">
@@ -47,16 +47,16 @@
       <div class="stage-view">
         <canvas role="img" aria-label="A paragraph of a Georgian building regulation in English, as a briefing note shows it. Set against the Georgian phrase by phrase, four phrases differ: glazed openings for light-transmitting openings, open and unobstructed for open, a longer side for the longest side, skylights for transparent ceilings. Each changed phrase is the wording of the 2009 International Building Code at the same section. Probes show the phrase is translated correctly alone and wrongly inside its sentence. A benchmark of six models into seven languages follows; the best holds 147 of 168 passages on both runs."></canvas>
         <button class="stage-start" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.5v13l11-6.5z"/></svg>Play, 0:50</button>
-</div>
+      </div>
       <p class="stage-cap" aria-live="polite"></p>
       <div class="stage-ctl">
         <button class="stage-pp" type="button" aria-label="Play"></button>
         <input type="range" min="0" max="50" step="0.01" value="0" aria-label="Position in the animation">
         <output></output>
         <div class="stage-chapters" role="group" aria-label="Chapters"></div>
-</div>
+      </div>
     </figure>
-</div>
+  </div>
 </section>
 
 <div class="wrap page">
@@ -91,7 +91,7 @@
       <div class="row"><span>One reserve: 4,096</span><span class="track"><i style="--v:30.4"></i><b style="--v:1.3"></b></span><span class="end done">1,245 + 52, finished</span></div>
       <div class="row"><span>No reasoning, limit 292</span><span class="track"><b style="--v:18.8"></b></span><span class="end done">0 + 55, finished</span></div>
       <p class="key"><span><i></i>reasoning tokens</span><span><b></b>translation tokens</span></p>
-</div>
+    </div>
   </figure>
 
   <p>The fix reads the stop reason and the token split, where the old code only doubled. When reasoning took the space, the next request gets one fixed reserve. When the output ends in a repeating tail, the fragment is stopped and the limit is not raised. Finished paragraphs are kept, so the PDF does not repeat the work of the preview, and an interrupted export resumes with the missing paragraphs only.</p>
@@ -147,8 +147,8 @@
       <p><b>Meaning key.</b> Exterior openings under §1205.2 face a public way, yard or court directly, per §1206; the porch abuts one of these; ceiling at least 2.15 m; the longest side at least 65% open and unobstructed; transparent ceilings need not open directly.</p>
       <blockquote>1205.2.2 Exterior openings. Exterior openings required for natural light in Subsection 1205.2 shall open directly onto a public way, yard, or court, as set forth in Section 1206. Exceptions: 1. Required exterior openings may open into a roofed porch (portico) where the porch (portico): 1.1. Abuts a public way, yard, or court; 1.2. Has a ceiling height of not less than 2.15 m; 1.3. Has <mark class="bad">a longer</mark> side at least 65 percent open and unobstructed; 2. <mark class="bad">Skylights</mark> are not required to open directly to a public way, yard, or court.</blockquote>
       <p>Translations: Gemini 3.8 Flash, low effort, first run, one call per passage, a plain translation prompt. In §1205.2.2 <mark>“open and unobstructed”</mark> is correct: there the Georgian has both words. A ban on the word across the document would break a correct neighbour, so the unit of checking is the clause.</p>
-</div>
-</div>
+    </div>
+  </div>
 
   <h2>It is recognition, not vocabulary</h2>
   <p>The model knows every word involved. Four probes with the same model and prompt show where the switch happens:</p>
@@ -175,8 +175,8 @@
         </table></div>
       </figure>
       <p>Eight of nine translations of §1205.2.2 limited the exception to skylights. The ninth wrote <mark>“Transparent ceilings (skylights)”</mark>. Medium effort removed the inserted <mark>“unobstructed”</mark> in all runs; high effort cost 2.2 times as much and passed one passage fewer.</p>
-</div>
-</div>
+    </div>
+  </div>
 
   <h2>A benchmark built on the places where the text departs</h2>
   <p>The first set had ten passages and included the three known failures, so it could screen models but not rank them. It screened more than forty combinations of model and effort. The second set was 24 complete passages from eleven chapters, chosen from the Georgian source alone. For each one a meaning key was written from the source before any model ran: the rule, its conditions, its exceptions, the identifiers that must survive. Keys and glossary were hashed and registered first.</p>
@@ -279,8 +279,8 @@
         </table></div>
       </figure>
       <p>The seven-language panel of five models is 3,360 translations. They cost $1.61 to produce and $10.71 with grading. Terra and Sonnet fail on different passages: with a glossary at least one of the two is usable on both runs in 162 of 168 cases.</p>
-</div>
-</div>
+    </div>
+  </div>
 
   <h2>What reduced the errors, and what did not</h2>
   <ul>
@@ -299,7 +299,7 @@
       <li><b>147 of 168</b> the best stable result over seven languages</li>
       <li><b>No calls</b> to open a finished note again; an interrupted one resumes</li>
     </ul>
-</div>
+  </div>
 
   <p>In the service this became three changes. Translation recovers by stop reason and no longer starves. A note interrupted in the middle keeps what it has. And the translation model is an operator setting, with OpenRouter as a provider, so the choice between the rows of the table above is made knowingly.</p>
 
@@ -321,8 +321,8 @@
         <li><b>Controls.</b> 16 of the 24 passages contain a glossary term and 8 do not. The 8 receive identical prompts in both arms and measure run-to-run variation.</li>
         <li><b>Terms are counted apart from meaning.</b> Whether the preferred term appears, and whether the same term is used across passages and runs, are separate columns.</li>
       </ul>
-</div>
-</div>
+    </div>
+  </div>
 
   <h2>What I am working on now</h2>
   <p>The controls the measurements point to are not in the service yet. A glossary per document, built from the document's own definitions. Checks before a translation is stored: numbers, units, section references, group markers and Latin tokens must match the source. A short list of qualifiers, such as <mark>each</mark>, <mark>only</mark>, <mark>throughout</mark> and <mark>long-term</mark>, checked in both directions. A paragraph that fails a check is shown in the original with a mark. The benchmark stays as the acceptance test for any change of model.</p>

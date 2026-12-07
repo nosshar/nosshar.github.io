@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/site.css?v=c11cf584">
 <link rel="stylesheet" href="../../assets/case.css?v=2be98de1">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Replacing a stalled SMS platform without stopping traffic","description":"Routes SMS from dozens of providers across the operator's connections, with rate limits and back-pressure. Six years in production.","inLanguage":"en","url":"https://nosshar.github.io/cases/sms-delivery-platform/","mainEntityOfPage":"https://nosshar.github.io/cases/sms-delivery-platform/","image":"https://nosshar.github.io/assets/og/sms-delivery-platform.5276f2a8.png","author":{"@type":"Person","@id":"https://nosshar.github.io/#me","name":"Maksim Afonin","jobTitle":"Senior Backend Engineer","url":"https://nosshar.github.io/","image":"https://nosshar.github.io/assets/photo-og.jpg","address":{"@type":"PostalAddress","addressLocality":"Tbilisi","addressCountry":"GE"},"sameAs":["https://www.linkedin.com/in/maksimafonin/","https://t.me/kornell","https://github.com/nosshar"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Maksim Afonin","item":"https://nosshar.github.io/"},{"@type":"ListItem","position":2,"name":"Selected work","item":"https://nosshar.github.io/#work"},{"@type":"ListItem","position":3,"name":"SMS delivery platform","item":"https://nosshar.github.io/cases/sms-delivery-platform/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Replacing a stalled SMS platform without stopping traffic","description":"Routes SMS from dozens of providers across the operator's connections, with rate limits and back-pressure. Six years in production.","inLanguage":"en","url":"https://nosshar.github.io/cases/sms-delivery-platform/","mainEntityOfPage":"https://nosshar.github.io/cases/sms-delivery-platform/","image":"https://nosshar.github.io/assets/og/sms-delivery-platform.5276f2a8.png","author":{"@type":"Person","@id":"https://nosshar.github.io/#me","name":"Maksim Afonin","jobTitle":"Senior Backend Engineer","url":"https://nosshar.github.io/","image":"https://nosshar.github.io/assets/photo-og.jpg","address":{"@type":"PostalAddress","addressLocality":"Tbilisi","addressCountry":"GE"},"sameAs":["https://www.linkedin.com/in/maksimafonin/","https://t.me/kornell"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Maksim Afonin","item":"https://nosshar.github.io/"},{"@type":"ListItem","position":2,"name":"Selected work","item":"https://nosshar.github.io/#work"},{"@type":"ListItem","position":3,"name":"SMS delivery platform","item":"https://nosshar.github.io/cases/sms-delivery-platform/"}]}]}</script>
 <script src="../../app.js?v=664bd25c" defer></script>
 </head>
 <body class="case">
@@ -47,16 +47,16 @@
       <div class="stage-view">
         <canvas class="mk" role="img" aria-label="A line of messages per day on a log scale, from tens of thousands to a median of 11 million with peaks of 25 million. Under it, the system that carried them: first a vendor platform whose queue fills at 200 thousand a day; then a bypass of three services (an API, a queue, a consumer) that sends into eight operator channels and writes records into the vendor platform so that it still counts statistics; then a platform of the team's own on RabbitMQ with a queue per region, queue tools, Zabbix monitoring and engineers on shift. A thermometer beside the line shows the mood of the business: alarm at the ceiling, relief after the bypass, routine at the end."></canvas>
         <button class="stage-start" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.5v13l11-6.5z"/></svg>Play, 0:50</button>
-</div>
+      </div>
       <p class="stage-cap" aria-live="polite"></p>
       <div class="stage-ctl">
         <button class="stage-pp" type="button" aria-label="Play"></button>
         <input type="range" min="0" max="50" step="0.01" value="0" aria-label="Position in the animation">
         <output></output>
         <div class="stage-chapters" role="group" aria-label="Chapters"></div>
-</div>
+      </div>
     </figure>
-</div>
+  </div>
 </section>
 
 <div class="wrap page">
@@ -133,7 +133,7 @@ $ rabbitmqctl set_parameter shovel drain-primary '{
       <li><b>2.5 months</b> to build, by a team of six</li>
       <li><b>6 years</b> in production, until 2015</li>
     </ul>
-</div>
+  </div>
 
   <h2>What was hard</h2>
   <ul>

@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/site.css?v=c11cf584">
 <link rel="stylesheet" href="../../assets/case.css?v=2be98de1">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Read a 542-page regulation once, then answer from its structure","description":"Answers questions over building regulations and tax codes. Every claim in an answer links to the exact clause it came from.","inLanguage":"en","url":"https://nosshar.github.io/cases/documentexpert/","mainEntityOfPage":"https://nosshar.github.io/cases/documentexpert/","image":"https://nosshar.github.io/assets/og/documentexpert.6f43db53.png","author":{"@type":"Person","@id":"https://nosshar.github.io/#me","name":"Maksim Afonin","jobTitle":"Senior Backend Engineer","url":"https://nosshar.github.io/","image":"https://nosshar.github.io/assets/photo-og.jpg","address":{"@type":"PostalAddress","addressLocality":"Tbilisi","addressCountry":"GE"},"sameAs":["https://www.linkedin.com/in/maksimafonin/","https://t.me/kornell","https://github.com/nosshar"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Maksim Afonin","item":"https://nosshar.github.io/"},{"@type":"ListItem","position":2,"name":"Selected work","item":"https://nosshar.github.io/#work"},{"@type":"ListItem","position":3,"name":"DocumentExpert","item":"https://nosshar.github.io/cases/documentexpert/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Read a 542-page regulation once, then answer from its structure","description":"Answers questions over building regulations and tax codes. Every claim in an answer links to the exact clause it came from.","inLanguage":"en","url":"https://nosshar.github.io/cases/documentexpert/","mainEntityOfPage":"https://nosshar.github.io/cases/documentexpert/","image":"https://nosshar.github.io/assets/og/documentexpert.6f43db53.png","author":{"@type":"Person","@id":"https://nosshar.github.io/#me","name":"Maksim Afonin","jobTitle":"Senior Backend Engineer","url":"https://nosshar.github.io/","image":"https://nosshar.github.io/assets/photo-og.jpg","address":{"@type":"PostalAddress","addressLocality":"Tbilisi","addressCountry":"GE"},"sameAs":["https://www.linkedin.com/in/maksimafonin/","https://t.me/kornell"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Maksim Afonin","item":"https://nosshar.github.io/"},{"@type":"ListItem","position":2,"name":"Selected work","item":"https://nosshar.github.io/#work"},{"@type":"ListItem","position":3,"name":"DocumentExpert","item":"https://nosshar.github.io/cases/documentexpert/"}]}]}</script>
 <script src="../../app.js?v=664bd25c" defer></script>
 </head>
 <body class="case">
@@ -48,16 +48,16 @@
         <canvas class="mk" role="img" aria-label="A long document as a strip of pages on the left. A first pass reads only its beginning and names its top-level unit. A second pass marks where each chapter begins; a check drops one wrong mark and finds a missing chapter. Then a window slides through every chapter at once and a tree of sections, clauses, tables and images grows on the right. The chapters are joined under one root and references become edges."></canvas>
         <div class="stage-tally"></div>
         <button class="stage-start" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.5v13l11-6.5z"/></svg>Play, 0:42</button>
-</div>
+      </div>
       <p class="stage-cap" aria-live="polite"></p>
       <div class="stage-ctl">
         <button class="stage-pp" type="button" aria-label="Play"></button>
         <input type="range" min="0" max="42" step="0.01" value="0" aria-label="Position in the animation">
         <output></output>
         <div class="stage-chapters" role="group" aria-label="Chapters"></div>
-</div>
+      </div>
     </figure>
-</div>
+  </div>
 </section>
 
 <div class="wrap page">
@@ -117,7 +117,7 @@ ORDER  BY path;</code></pre>
     <div class="stage-ctl">
       <button class="stage-pp" type="button" aria-label="Play"></button>
       <div class="stage-chapters" role="group" aria-label="Steps"></div>
-</div>
+    </div>
   </figure>
 
   <p>A user works with a set of documents that were all read this way. A question is rewritten in the languages of the set; two Georgian documents and an English one give two variants. Every wording is embedded and searched, and only nodes above a minimum score are kept:</p>
@@ -163,7 +163,7 @@ ORDER  BY path;</code></pre>
       <li><b>A briefing note</b> with the answer and its quotes, as a PDF</li>
       <li><b>Live</b>, piloted on building regulations and two tax codes</li>
     </ul>
-</div>
+  </div>
 
   <h2>What it runs on</h2>
   <p>A k3s cluster of three server nodes and two workers, with Longhorn for storage and Elasticsearch on three nodes. Up to eight rerankers share one V100 with 32 GB. Model calls go through a task runtime I wrote for this: a pool of API keys with a budget for each, in tokens per minute and per day, where a provider error is an ordinary event and not a failure of the run.</p>

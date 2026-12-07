@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/site.css?v=c11cf584">
 <link rel="stylesheet" href="../../assets/case.css?v=2be98de1">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Tables are drawn, not written","description":"Reads legal documents as they were drawn: tables from their thin lines, bold and superscripts from the runs of glyphs. No model in the path, so the same page always gives the same result.","inLanguage":"en","url":"https://nosshar.github.io/cases/pdf-extractor/","mainEntityOfPage":"https://nosshar.github.io/cases/pdf-extractor/","image":"https://nosshar.github.io/assets/og/pdf-extractor.f964db2f.png","author":{"@type":"Person","@id":"https://nosshar.github.io/#me","name":"Maksim Afonin","jobTitle":"Senior Backend Engineer","url":"https://nosshar.github.io/","image":"https://nosshar.github.io/assets/photo-og.jpg","address":{"@type":"PostalAddress","addressLocality":"Tbilisi","addressCountry":"GE"},"sameAs":["https://www.linkedin.com/in/maksimafonin/","https://t.me/kornell","https://github.com/nosshar"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Maksim Afonin","item":"https://nosshar.github.io/"},{"@type":"ListItem","position":2,"name":"Selected work","item":"https://nosshar.github.io/#work"},{"@type":"ListItem","position":3,"name":"PDF extractor","item":"https://nosshar.github.io/cases/pdf-extractor/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Tables are drawn, not written","description":"Reads legal documents as they were drawn: tables from their thin lines, bold and superscripts from the runs of glyphs. No model in the path, so the same page always gives the same result.","inLanguage":"en","url":"https://nosshar.github.io/cases/pdf-extractor/","mainEntityOfPage":"https://nosshar.github.io/cases/pdf-extractor/","image":"https://nosshar.github.io/assets/og/pdf-extractor.f964db2f.png","author":{"@type":"Person","@id":"https://nosshar.github.io/#me","name":"Maksim Afonin","jobTitle":"Senior Backend Engineer","url":"https://nosshar.github.io/","image":"https://nosshar.github.io/assets/photo-og.jpg","address":{"@type":"PostalAddress","addressLocality":"Tbilisi","addressCountry":"GE"},"sameAs":["https://www.linkedin.com/in/maksimafonin/","https://t.me/kornell"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Maksim Afonin","item":"https://nosshar.github.io/"},{"@type":"ListItem","position":2,"name":"Selected work","item":"https://nosshar.github.io/#work"},{"@type":"ListItem","position":3,"name":"PDF extractor","item":"https://nosshar.github.io/cases/pdf-extractor/"}]}]}</script>
 <script src="../../app.js?v=664bd25c" defer></script>
 </head>
 <body class="case">
@@ -48,16 +48,16 @@
         <canvas class="mk" role="img" aria-label="A page with a table of stair dimensions. The table's lines turn out to be separate thin rectangles. They are joined into closed regions, a grid shows which regions are merged cells, each piece of text goes to the cell that contains its centre, and the table comes out as HTML with rowspan and colspan."></canvas>
         <div class="stage-tally"></div>
         <button class="stage-start" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 3.5v13l11-6.5z"/></svg>Play, 0:31</button>
-</div>
+      </div>
       <p class="stage-cap" aria-live="polite"></p>
       <div class="stage-ctl">
         <button class="stage-pp" type="button" aria-label="Play"></button>
         <input type="range" min="0" max="31" step="0.01" value="0" aria-label="Position in the animation">
         <output></output>
         <div class="stage-chapters" role="group" aria-label="Chapters"></div>
-</div>
+      </div>
     </figure>
-</div>
+  </div>
 </section>
 
 <div class="wrap page">
@@ -121,7 +121,7 @@ for d in page.get_drawings()[:3]:
     <div class="stage-ctl">
       <button class="stage-pp" type="button" aria-label="Play"></button>
       <div class="stage-chapters" role="group" aria-label="Steps"></div>
-</div>
+    </div>
   </figure>
 
   <p>For text the extractor reads the runs of glyphs a line is made of and watches for changes: indent, font size, weight, slant, height above the baseline. A larger bold line after a gap is a heading. A smaller run raised above the baseline is a superscript.</p>
@@ -162,7 +162,7 @@ data: {"pages": 542, "blocks": 7877}</code></pre>
       <li><b>No model</b> anywhere in the extraction</li>
       <li><b>Same page</b>, same output, every time</li>
     </ul>
-</div>
+  </div>
 
   <h2>What was hard</h2>
   <ul>
